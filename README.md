@@ -60,3 +60,19 @@ Todos os pacientes cadastrados nos testes são fictícios.
 
 O armazenamento em CSV na versão publicada do Streamlit
 não deve ser considerado permanente.
+
+## Aplicação Streamlit publicada
+
+A aplicação está disponível no Streamlit Community Cloud:
+
+https://atividadegradioapp-5bvcewt8vbtexajev6a2df.streamlit.app/
+
+## Execução local do Gradio
+
+A aplicação Gradio foi executada localmente no Windows,
+utilizando o endereço http://127.0.0.1:7860.
+
+A captura de tela da execução local está disponível
+no arquivo Gradio_Execucao_Local.png.
+
+![Execução local do Gradio](Gradio_Execucao_Local.png)

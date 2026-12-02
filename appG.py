@@ -125,4 +125,4 @@ with gr.Blocks() as demo:
     )
 
 # Executar aplicativo no Google Colab
-demo.launch(share=True, inline=True)
+demo.launch()
